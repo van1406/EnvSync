@@ -1,0 +1,22 @@
+node_modules/
+dist/
+build/
+.DS_Store
+*.log
+npm-debug.log*
+
+# Local database (contains ciphertext, never commit)
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Secrets — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
